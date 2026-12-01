@@ -2,10 +2,11 @@
   "date": "2026-11-22 20:00 00:00",
   "type": "Sun Open-11",
   "home": {
-    "key": "HeHeFC"
+    "key": "HeHeFC",
+    "score": 6
   },
   "away": {
-    "key": "GSFLocomotive"
-  },
-  "schedule": true
+    "key": "GSFLocomotive",
+    "score": 0
+  }
 }

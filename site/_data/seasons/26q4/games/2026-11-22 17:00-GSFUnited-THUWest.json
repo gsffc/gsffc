@@ -2,10 +2,11 @@
   "date": "2026-11-22 17:00 00:00",
   "type": "Sun Open-11",
   "home": {
-    "key": "GSFUnited"
+    "key": "GSFUnited",
+    "score": 5
   },
   "away": {
-    "key": "THUWest"
-  },
-  "schedule": true
+    "key": "THUWest",
+    "score": 3
+  }
 }
